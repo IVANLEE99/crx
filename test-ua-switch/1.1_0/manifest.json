@@ -1,0 +1,26 @@
+{
+   "action": {
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content.js" ],
+      "matches": [ "*://*.test_domain.com/*" ],
+      "run_at": "document_start"
+   } ],
+   "description": "Your_site Test Switcher",
+   "host_permissions": [ "*://*.test_domain.com/*" ],
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArmB2+F9RlqY9x8w1vmDto0oV4rBYcBMGKsraXpWWrdejydiAdKV6ZM0Iv+DLMVSv+NjvnqMM2XxhzJO37CV647ieWr4UkofCh3DXr+VMOA0Wvj/QuoX+bURnUoRAD206Xg0XcbWY7TrY2hRGBNIP6l019Ik/BPnWpECvJYGUBAlislPIWoqBxkvtjco1k/DXoQAeGqIofmMRQbrjBIHpn+wsTchDyy7wZmr6f0FcLlu0lmgtH97amcW1miud7F0o3pi6xb37GPcxTzPMzMLTPJTeNUBOt5maf1g8H9rnPFTtbV5D8F+yaMPY8RKmEwEv43WNEU1R9dHCXEuhDmqhqwIDAQAB",
+   "manifest_version": 3,
+   "name": "Your_site Test Switcher",
+   "permissions": [ "storage", "declarativeNetRequest", "declarativeNetRequestWithHostAccess", "activeTab" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.1"
+}
